@@ -55,19 +55,19 @@ Git e GitHub.
 
 Integrantes:
 
-Gedson Eber Ribeiro Silva 
+Gedson Eber Ribeiro Silva. 
 (01770703)
 
-Julio Ferreira da Silva Neto 
+Julio Ferreira da Silva Neto. 
 (01808964)
 
-Iarlley Oliveira França 
+Iarlley Oliveira França. 
 (01812784)
 
-Wendel Alexandre Pereira do Nascimento 
+Wendel Alexandre Pereira do Nascimento. 
 (01800433)
 
-Cleydson Barbosa da Silva Ramos
+Cleydson Barbosa da Silva Ramos.
 (01786045)
 
 Pré-requisitos

@@ -1,0 +1,42 @@
+{
+  "passeios": [
+    {
+      "nome": "Praia de Maria Farinha",
+      "categoria": "Praia e natureza",
+      "descricao": "Uma opção conhecida para aproveitar o litoral, a paisagem e atividades ao ar livre.",
+      "imagem": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "nome": "Praia do Janga",
+      "categoria": "Lazer",
+      "descricao": "Lugar para caminhar, apreciar a vista e aproveitar momentos de lazer à beira-mar.",
+      "imagem": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "nome": "Igreja de Nossa Senhora do Ó",
+      "categoria": "Cultura e história",
+      "descricao": "Uma referência histórica e cultural para conhecer a memória da região.",
+      "imagem": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "restaurantes": [
+    {
+      "nome": "Sabores do Litoral",
+      "categoria": "Culinária regional",
+      "descricao": "Sugestão de espaço para apresentar pratos e sabores típicos da região.",
+      "imagem": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "nome": "Cantinho da Praia",
+      "categoria": "Restaurante",
+      "descricao": "Um exemplo de estabelecimento para incluir informações, endereço e horário.",
+      "imagem": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "nome": "Cozinha de Paulista",
+      "categoria": "Comida local",
+      "descricao": "Área demonstrativa para divulgar restaurantes e valorizar a gastronomia local.",
+      "imagem": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+    }
+  ]
+}

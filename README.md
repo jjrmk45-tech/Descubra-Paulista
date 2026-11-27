@@ -162,3 +162,5 @@ Checklist para entrega
  link do Pull Request anexado à entrega.
 Licença
 Projeto acadêmico desenvolvido para fins educacionais.
+Com o intuito de demostrar os melhores pontos turísticos de paulista.
+

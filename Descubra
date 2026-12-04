@@ -1,0 +1,20 @@
+descubra-paulista/
+├── public/
+│   └── imagens/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Hero.jsx
+│   │   ├── SearchBar.jsx
+│   │   ├── PlaceCard.jsx
+│   │   └── Footer.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Praias.jsx
+│   │   ├── Cultura.jsx
+│   │   └── Lazer.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+└── package.json
